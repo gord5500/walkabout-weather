@@ -1,0 +1,30 @@
+{
+ "updated": 1796694835,
+ "source": "Open-Meteo.com (CC BY 4.0)",
+ "trails": {
+  "walterbean": {
+   "overcast": 0.0,
+   "rain": 0.0,
+   "snow": 0.0,
+   "fog": 0.0,
+   "windKmh": 19.2,
+   "tempC": 0.1,
+   "code": 0,
+   "snowDepthM": 0.0,
+   "isDay": 0,
+   "time": "2026-12-08T01:45"
+  },
+  "lakelouise": {
+   "overcast": 0.16,
+   "rain": 0.0,
+   "snow": 0.0,
+   "fog": 0.0,
+   "windKmh": 6.8,
+   "tempC": -8.5,
+   "code": 1,
+   "snowDepthM": 0.04,
+   "isDay": 0,
+   "time": "2026-12-08T01:45"
+  }
+ }
+}
