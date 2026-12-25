@@ -1,5 +1,5 @@
 {
- "updated": 1798211140,
+ "updated": 1798214045,
  "source": "Data Source: Environment and Climate Change Canada",
  "trails": {
   "walterbean": {
@@ -7,8 +7,8 @@
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 21.6,
-   "tempC": -5.6,
+   "windKmh": 22.7,
+   "tempC": -5.0,
    "snowDepthM": 0.0,
    "time": "2026-12-25T15:00:00Z"
   },
@@ -17,8 +17,8 @@
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 3.2,
-   "tempC": -14.7,
+   "windKmh": 4.0,
+   "tempC": -14.9,
    "snowDepthM": 0.34,
    "time": "2026-12-25T15:00:00Z"
   },
@@ -27,9 +27,9 @@
    "rain": 0.35,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 46.0,
-   "tempC": 10.7,
-   "snowDepthM": 0.03,
+   "windKmh": 45.1,
+   "tempC": 10.5,
+   "snowDepthM": 0.04,
    "time": "2026-12-25T15:00:00Z"
   },
   "hautesgorges": {
@@ -37,9 +37,9 @@
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 5.8,
-   "tempC": 0.5,
-   "snowDepthM": 0.0,
+   "windKmh": 3.5,
+   "tempC": -0.2,
+   "snowDepthM": 0.02,
    "time": "2026-12-25T15:00:00Z"
   },
   "grasslands": {
@@ -47,8 +47,8 @@
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 12.5,
-   "tempC": -4.5,
+   "windKmh": 12.0,
+   "tempC": -3.6,
    "snowDepthM": 0.0,
    "time": "2026-12-25T15:00:00Z"
   },
@@ -57,8 +57,8 @@
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 39.7,
-   "tempC": -7.5,
+   "windKmh": 38.9,
+   "tempC": -7.6,
    "snowDepthM": 0.06,
    "time": "2026-12-25T15:00:00Z"
   }
