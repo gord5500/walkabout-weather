@@ -1,0 +1,83 @@
+name: Turn a trail on or off
+on:
+  workflow_dispatch:
+    inputs:
+      trail:
+        description: Trail
+        type: choice
+        required: true
+        options:
+          - Walter Bean
+          - Lake Louise
+          - Skyline
+          - Le Riverain
+          - Three Sisters
+          - Kabeyun
+          - All trails
+      state:
+        description: Turn it
+        type: choice
+        required: true
+        options:
+          - "off"
+          - "on"
+run-name: ${{ inputs.trail }} ${{ inputs.state }}
+permissions:
+  contents: write
+# per trail: of several waiting runs GitHub keeps only the newest, which must never drop another trail's switch
+concurrency:
+  group: trail-switch-${{ inputs.trail }}
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Change trails.json
+        env:
+          TRAIL: ${{ inputs.trail }}
+          STATE: ${{ inputs.state }}
+        run: |
+          cat > /tmp/set_trail.py <<'PY'
+          import json, os, sys
+
+          NAMES = {
+              "Walter Bean": "walterbean",
+              "Lake Louise": "lakelouise",
+              "Skyline": "skyline",
+              "Le Riverain": "hautesgorges",
+              "Three Sisters": "grasslands",
+              "Kabeyun": "sleepinggiant",
+          }
+          trail, state = os.environ["TRAIL"], os.environ["STATE"]
+          if state not in ("on", "off"):
+              sys.exit("state must be on or off")
+          if trail != "All trails" and trail not in NAMES:
+              sys.exit("no such trail")
+
+          with open("trails.json", encoding="utf-8") as f:
+              data = json.load(f)
+          for name, key in NAMES.items():
+              if trail in ("All trails", name):
+                  data["trails"][key] = state
+          if set(data["trails"]) != set(NAMES.values()) or any(v not in ("on", "off") for v in data["trails"].values()):
+              sys.exit("trails.json would not be right, left as it was")
+          with open("trails.json", "w", encoding="utf-8", newline="\n") as f:
+              json.dump(data, f, indent=2)
+              f.write("\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # the weather job pushes here too: when it was first, start again from what is there now
+          for try in 1 2 3 4 5 6; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 /tmp/set_trail.py
+            git add trails.json
+            if git diff --cached --quiet; then echo "Already $STATE"; exit 0; fi
+            git commit -q -m "$TRAIL $STATE"
+            if git push origin HEAD:main; then cat trails.json; exit 0; fi
+            sleep $((try * 2))
+          done
+          echo "::error::Could not save the change, run it again"
+          exit 1

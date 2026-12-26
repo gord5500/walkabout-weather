@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Walkabout trails</title>
+<style>
+  body { margin: 0; background: #f4efe4; color: #2c2a25; font: 18px/1.4 system-ui, sans-serif; }
+  main { max-width: 26rem; margin: 0 auto; padding: 24px 16px 40px; }
+  h1 { font-size: 26px; margin: 0 0 16px; }
+  ul { list-style: none; margin: 0 0 24px; padding: 0; background: #fff; border-radius: 12px; }
+  li { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; }
+  li + li { border-top: 1px solid #e6dfd0; }
+  b { padding: 3px 12px; border-radius: 99px; font-size: 16px; background: #dcebd9; color: #1f5226; }
+  b.off { background: #a32a1c; color: #fff; }
+  #error { background: #a32a1c; color: #fff; padding: 14px 16px; border-radius: 12px; margin: 0 0 24px; }
+  a { display: block; text-align: center; padding: 15px; border-radius: 12px; background: #b4490f; color: #fff; font-weight: 600; text-decoration: none; }
+  a:focus-visible { outline: 3px solid #2c2a25; outline-offset: 3px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Walkabout trails</h1>
+  <p id="error" role="alert" hidden></p>
+  <ul id="list" aria-live="polite" hidden></ul>
+  <a href="https://github.com/gord5500/walkabout-weather/actions/workflows/trails.yml">Turn a trail on or off</a>
+</main>
+<script>
+const NAMES = [["walterbean", "Walter Bean"], ["lakelouise", "Lake Louise"], ["skyline", "Skyline"],
+  ["hautesgorges", "Le Riverain"], ["grasslands", "Three Sisters"], ["sleepinggiant", "Kabeyun"]];
+const list = document.getElementById("list"), error = document.getElementById("error");
+async function show() {
+  try {
+    const r = await fetch("trails.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("error " + r.status);
+    const trails = (await r.json()).trails;
+    if (!trails || typeof trails !== "object") throw new Error("the list is empty");
+    list.replaceChildren(...NAMES.map(([id, name]) => {
+      const li = document.createElement("li"), b = document.createElement("b"), off = trails[id] === "off";
+      b.textContent = off ? "Closed" : "Open";
+      b.className = off ? "off" : "";
+      li.append(name, b);
+      return li;
+    }));
+    list.hidden = false; error.hidden = true;
+  } catch (e) {
+    error.textContent = "Can't read the trail list (" + e.message + ").";
+    error.hidden = false; list.hidden = true;
+  }
+}
+show();
+setInterval(show, 20000);
+</script>
+</body>
+</html>
