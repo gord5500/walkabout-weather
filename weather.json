@@ -1,46 +1,46 @@
 {
- "updated": 1798296728,
+ "updated": 1798301129,
  "source": "Data Source: Environment and Climate Change Canada",
  "trails": {
   "walterbean": {
-   "overcast": 0.64,
-   "rain": 0.0,
-   "snow": 0.0,
-   "fog": 0.0,
-   "windKmh": 15.3,
-   "tempC": -0.7,
-   "snowDepthM": 0.0,
-   "time": "2026-12-26T14:00:00Z"
-  },
-  "lakelouise": {
-   "overcast": 0.85,
-   "rain": 0.0,
-   "snow": 0.0,
-   "fog": 1.0,
-   "windKmh": 1.7,
-   "tempC": -14.7,
-   "snowDepthM": 0.33,
-   "time": "2026-12-26T14:00:00Z"
-  },
-  "skyline": {
-   "overcast": 0.46,
-   "rain": 0.0,
-   "snow": 0.0,
-   "fog": 0.0,
-   "windKmh": 34.7,
-   "tempC": -1.3,
-   "snowDepthM": 0.0,
-   "time": "2026-12-26T14:00:00Z"
-  },
-  "hautesgorges": {
    "overcast": 0.0,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 4.5,
-   "tempC": -6.7,
+   "windKmh": 16.7,
+   "tempC": 2.1,
+   "snowDepthM": 0.0,
+   "time": "2026-12-26T16:00:00Z"
+  },
+  "lakelouise": {
+   "overcast": 0.0,
+   "rain": 0.0,
+   "snow": 0.0,
+   "fog": 0.0,
+   "windKmh": 2.1,
+   "tempC": -15.0,
+   "snowDepthM": 0.33,
+   "time": "2026-12-26T16:00:00Z"
+  },
+  "skyline": {
+   "overcast": 0.0,
+   "rain": 0.0,
+   "snow": 0.0,
+   "fog": 0.0,
+   "windKmh": 33.1,
+   "tempC": -0.7,
+   "snowDepthM": 0.01,
+   "time": "2026-12-26T16:00:00Z"
+  },
+  "hautesgorges": {
+   "overcast": 0.04,
+   "rain": 0.0,
+   "snow": 0.0,
+   "fog": 0.0,
+   "windKmh": 8.7,
+   "tempC": -1.1,
    "snowDepthM": 0.04,
-   "time": "2026-12-26T14:00:00Z"
+   "time": "2026-12-26T16:00:00Z"
   },
   "grasslands": {
    "overcast": 0.0,
@@ -48,19 +48,19 @@
    "snow": 0.0,
    "fog": 0.0,
    "windKmh": 14.8,
-   "tempC": -7.2,
+   "tempC": -7.5,
    "snowDepthM": 0.0,
-   "time": "2026-12-26T14:00:00Z"
+   "time": "2026-12-26T16:00:00Z"
   },
   "sleepinggiant": {
    "overcast": 0.0,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 34.8,
-   "tempC": -3.8,
+   "windKmh": 35.2,
+   "tempC": -2.8,
    "snowDepthM": 0.05,
-   "time": "2026-12-26T14:00:00Z"
+   "time": "2026-12-26T16:00:00Z"
   }
  }
 }
