@@ -1,16 +1,16 @@
 {
- "updated": 1798448736,
+ "updated": 1798452341,
  "source": "Data Source: Environment and Climate Change Canada",
  "trails": {
   "walterbean": {
-   "overcast": 0.0,
+   "overcast": 0.32,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 7.8,
-   "tempC": 0.0,
+   "windKmh": 8.1,
+   "tempC": -1.5,
    "snowDepthM": 0.0,
-   "time": "2026-12-28T09:00:00Z"
+   "time": "2026-12-28T10:00:00Z"
   },
   "lakelouise": {
    "overcast": 0.0,
@@ -18,49 +18,49 @@
    "snow": 0.0,
    "fog": 0.0,
    "windKmh": 2.9,
-   "tempC": -12.5,
+   "tempC": -12.4,
    "snowDepthM": 0.33,
-   "time": "2026-12-28T09:00:00Z"
+   "time": "2026-12-28T10:00:00Z"
   },
   "skyline": {
    "overcast": 0.0,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 5.3,
-   "tempC": -2.7,
-   "snowDepthM": 0.01,
-   "time": "2026-12-28T09:00:00Z"
+   "windKmh": 5.8,
+   "tempC": -3.0,
+   "snowDepthM": 0.02,
+   "time": "2026-12-28T10:00:00Z"
   },
   "hautesgorges": {
    "overcast": 0.47,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 1.8,
-   "tempC": -7.8,
+   "windKmh": 2.1,
+   "tempC": -7.9,
    "snowDepthM": 0.04,
-   "time": "2026-12-28T09:00:00Z"
+   "time": "2026-12-28T10:00:00Z"
   },
   "grasslands": {
    "overcast": 0.0,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 12.4,
-   "tempC": -6.1,
+   "windKmh": 11.2,
+   "tempC": -7.4,
    "snowDepthM": 0.0,
-   "time": "2026-12-28T09:00:00Z"
+   "time": "2026-12-28T10:00:00Z"
   },
   "sleepinggiant": {
-   "overcast": 0.45,
+   "overcast": 0.35,
    "rain": 0.0,
    "snow": 0.0,
    "fog": 0.0,
-   "windKmh": 7.3,
-   "tempC": -1.8,
+   "windKmh": 6.6,
+   "tempC": -1.7,
    "snowDepthM": 0.04,
-   "time": "2026-12-28T09:00:00Z"
+   "time": "2026-12-28T10:00:00Z"
   }
  }
 }
